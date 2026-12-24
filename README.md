@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/morri522/lantern-vale/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/morri522/lantern-vale/reward.svg)
+
+Competition: https://make.fun/bounty/best-open-world-game-20261224-0000
+
 # Lantern Vale
 
 An open-world courier adventure for the make.fun "Make the best open world game"
