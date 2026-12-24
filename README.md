@@ -2,6 +2,8 @@
 ![rank](https://make.fun/badge/best-open-world-game-20261224-0000/morri522/lantern-vale/rank.svg)
 ![reward](https://make.fun/badge/best-open-world-game-20261224-0000/morri522/lantern-vale/reward.svg)
 
+Entered in [Make the best open world game on make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 Competition: https://make.fun/bounty/best-open-world-game-20261224-0000
 
 # Lantern Vale
